@@ -1,0 +1,114 @@
+[
+  {
+    "id": "faq-01",
+    "category": "Internship Overview",
+    "question": "What is the CodeAlpha Artificial Intelligence internship?",
+    "keywords": "codealpha ai internship overview hands-on machine learning real-world",
+    "answer": "The CodeAlpha Artificial Intelligence internship is a hands-on program focused on AI model development, machine learning workflows, and real-time data processing with mentorship."
+  },
+  {
+    "id": "faq-02",
+    "category": "Completion Criteria",
+    "question": "How many tasks do I need to complete for the internship certificate?",
+    "keywords": "minimum tasks eligible certificate complete 2 or 3",
+    "answer": "To be eligible for the CodeAlpha internship certificate, you must complete a minimum of 2 or 3 tasks out of the 4 listed tasks. Submitting only 1 task is considered incomplete."
+  },
+  {
+    "id": "faq-03",
+    "category": "GitHub Submission",
+    "question": "How should I name my GitHub repository for the projects?",
+    "keywords": "github repository name CodeAlpha_ProjectName upload source code",
+    "answer": "You should upload your complete source code to a GitHub repository following the naming format CodeAlpha_ProjectName (for example, CodeAlpha_FAQChatbot)."
+  },
+  {
+    "id": "faq-04",
+    "category": "Submission Process",
+    "question": "Where and how do I submit my completed tasks?",
+    "keywords": "submit submission form whatsapp group link",
+    "answer": "You must submit your completed tasks using the official Submission Form shared in your respective WhatsApp group, after posting your project video explanation and GitHub link on LinkedIn."
+  },
+  {
+    "id": "faq-05",
+    "category": "LinkedIn Requirements",
+    "question": "What do I need to post on LinkedIn during the internship?",
+    "keywords": "linkedin post tag @CodeAlpha video explanation github link",
+    "answer": "First, share your internship status on LinkedIn tagging @CodeAlpha. After finishing your tasks, post a video explanation of your project on LinkedIn along with your GitHub repository link."
+  },
+  {
+    "id": "faq-06",
+    "category": "Perks & Benefits",
+    "question": "What perks and certificates are included in the internship?",
+    "keywords": "perks benefits offer letter completion certificate qr verified lor placement resume",
+    "answer": "Internship perks include an Internship Offer Letter, QR-Verified Completion Certificate, Unique ID Certificate, performance-based Letter of Recommendation, job/placement support, and resume building support."
+  },
+  {
+    "id": "faq-07",
+    "category": "Task 1",
+    "question": "What are the requirements for the Language Translation Tool task?",
+    "keywords": "task 1 language translation tool api google translate microsoft translator tts copy",
+    "answer": "Task 1 requires building a UI where users enter text and pick source and target languages, sending the text to a translation API (like Google Translate or Microsoft Translator), displaying the translated text, and optionally adding a copy button or text-to-speech."
+  },
+  {
+    "id": "faq-08",
+    "category": "Task 2",
+    "question": "How does the FAQ Chatbot task work?",
+    "keywords": "task 2 faq chatbot nltk spacy preprocess cosine similarity intent matching",
+    "answer": "Task 2 involves collecting FAQs, preprocessing text with NLP libraries like NLTK or SpaCy, matching user questions to the most similar FAQ using cosine similarity or intent matching, and displaying the best answer in a chat UI."
+  },
+  {
+    "id": "faq-09",
+    "category": "Task 3",
+    "question": "What technologies are recommended for Music Generation with AI?",
+    "keywords": "task 3 music generation midi music21 rnn lstm gan audio",
+    "answer": "Task 3 recommends collecting MIDI music data, preprocessing note sequences with music21, training a deep learning model such as an LSTM (RNN) or GAN, and converting generated sequences back into MIDI or audio."
+  },
+  {
+    "id": "faq-10",
+    "category": "Task 4",
+    "question": "What models and algorithms are used in the Object Detection and Tracking task?",
+    "keywords": "task 4 object detection tracking opencv yolo faster r-cnn sort deep sort webcam video",
+    "answer": "Task 4 uses OpenCV for webcam or video input, a pre-trained detector like YOLO or Faster R-CNN for bounding boxes, and tracking algorithms like SORT or Deep SORT to render real-time labels and persistent tracking IDs."
+  },
+  {
+    "id": "faq-11",
+    "category": "Contact & Support",
+    "question": "How can I contact CodeAlpha support?",
+    "keywords": "contact email whatsapp website phone support help",
+    "answer": "You can reach CodeAlpha via website (www.codealpha.tech), WhatsApp (+91 9336576683), or email (services@codealpha.tech / services.codealpha@gmail.com)."
+  },
+  {
+    "id": "faq-12",
+    "category": "Technical Setup",
+    "question": "Which Python version and environment setup should I use?",
+    "keywords": "python virtual environment venv pip install requirements",
+    "answer": "Use a dedicated Python virtual environment (python -m venv .venv) and install each project's dependencies from its requirements.txt file to keep packages isolated and reproducible."
+  },
+  {
+    "id": "faq-13",
+    "category": "Technical Setup",
+    "question": "How do I download NLTK corpora like punkt and stopwords?",
+    "keywords": "nltk download punkt stopwords wordnet tokenizer corpus",
+    "answer": "Run nltk.download('punkt'), nltk.download('punkt_tab'), nltk.download('stopwords'), and nltk.download('wordnet') in Python. Our chatbot pipeline checks and downloads missing corpora automatically."
+  },
+  {
+    "id": "faq-14",
+    "category": "NLP Concepts",
+    "question": "Why does this chatbot use TF-IDF and cosine similarity?",
+    "keywords": "tf-idf cosine similarity vector matching nlp weighting",
+    "answer": "TF-IDF weights informative keywords higher than common words, and cosine similarity measures the angle between normalized query and FAQ vectors, allowing accurate matching even when phrasing varies."
+  },
+  {
+    "id": "faq-15",
+    "category": "Troubleshooting",
+    "question": "What happens if I ask a question that is not in the FAQ list?",
+    "keywords": "unknown question out of scope fallback threshold confidence",
+    "answer": "If the highest cosine similarity score falls below the confidence threshold, the chatbot returns a polite fallback message and suggests the closest related topics."
+  },
+  {
+    "id": "faq-16",
+    "category": "Certification",
+    "question": "Is the completion certificate verifiable?",
+    "keywords": "certificate qr verified unique id authenticity",
+    "answer": "Yes! CodeAlpha provides a QR-verified Completion Certificate along with a Unique ID Certificate so employers can verify your credential."
+  }
+]
